@@ -9,13 +9,13 @@
 
 **Frame OS TV — Active Prototype Development**
 
-Frame OS TV is currently being developed and tested on a Lloyd 43FS551E Smart TV running webOS 23.
+- Frame OS TV is currently being developed and tested on a Lloyd 43FS551E Smart TV running webOS 23.
 
-The current prototype includes a home interface, live clock, startup screen, About section and Settings.
+- The current prototype includes a home interface, live clock, startup screen, About section and Settings.
 
-webOS 23 is an experimental implementation at this stage. Compatibility with other devices and distribution options are still under investigation.
+- webOS 23 is an experimental implementation at this stage. Compatibility with other devices and distribution options are still under investigation.
 
-See [Frame OS TV Development Progress](docs/FRAME-OS-TV-PROGRESS.md) for completed features and current development status.
+- See [Frame OS TV Development Progress](docs/FRAME-OS-TV-PROGRESS.md) for completed features and current development status.
 
 ## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25">Ecosystem direction
 
