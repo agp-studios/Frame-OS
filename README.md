@@ -32,6 +32,7 @@ Frame OS is under active development. Frame OS TV has reached the working protot
 - Design software that works well with its intended devices and input methods.
 - Prioritise reliability, usability, privacy and maintainability.
 - Expand the ecosystem in planned stages.
+- Expected Launch 2027-2028
 
 ## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25">Creator
 
