@@ -5,19 +5,25 @@
  <h4 align="center">Building a connected software experience, starting with Frame OS TV.</h4>
  
 
-## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25">Current development focus
+## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25"> Current development focus
 
-**Frame OS TV — Android TV**
+**Frame OS TV — Active Prototype Development**
 
->Android TV is the sole target platform for the initial Frame OS TV project.
+Frame OS TV is currently being developed and tested on a Lloyd 43FS551E Smart TV running webOS 23.
+
+The current prototype includes a home interface, live clock, startup screen, About section and Settings.
+
+webOS 23 is an experimental implementation at this stage. Compatibility with other devices and distribution options are still under investigation.
+
+See [Frame OS TV Development Progress](docs/FRAME-OS-TV-PROGRESS.md) for completed features and current development status.
 
 ## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25">Ecosystem direction
 
 The wider Frame Ecosystem may expand into additional software products over time. Each product will be documented as its scope and technical plans are confirmed.
 
-## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25">Project status
+## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25"> Project status
 
-Frame OS is in the planning and foundation stage. Product documentation and technical research come before implementation.
+Frame OS is under active development. Frame OS TV has reached the working prototype stage, with further development, testing and platform research ongoing.
 
 ## <img src="https://github.com/user-attachments/assets/2526635d-d11e-454f-bcaa-11dbe40cf266" alt="Frame OS Logo" width="25">Project goals
 
